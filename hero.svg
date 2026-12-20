@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+  <title id="title">Paul · macOS 独立开发者</title>
+  <desc id="desc">深蓝色制图网格上的 Paul 字标、银色遥控器与语音波形。</desc>
+  <defs>
+    <clipPath id="banner"><rect width="1200" height="390" rx="26"/></clipPath>
+    <linearGradient id="base" x2="1" y2=".4">
+      <stop stop-color="#071522"/><stop offset=".52" stop-color="#0a2034"/><stop offset="1" stop-color="#063e49"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#0ecdb7" stop-opacity=".37"/><stop offset="1" stop-color="#02828f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="silver">
+      <stop stop-color="#628a98"/><stop offset=".045" stop-color="#d3ebef"/>
+      <stop offset=".10" stop-color="#fff"/><stop offset=".23" stop-color="#f1fafa"/>
+      <stop offset=".78" stop-color="#c9dce2"/><stop offset=".915" stop-color="#ecf9fa"/><stop offset="1" stop-color="#7196a6"/>
+    </linearGradient>
+    <linearGradient id="dial" x2=".44" y2="1">
+      <stop stop-color="#364c5e"/><stop offset=".5" stop-color="#172c3d"/><stop offset="1" stop-color="#0c1929"/>
+    </linearGradient>
+    <linearGradient id="wave">
+      <stop stop-color="#3e9ba8" stop-opacity="0"/><stop offset=".38" stop-color="#55eee2"/>
+      <stop offset=".7" stop-color="#70f9e2"/><stop offset="1" stop-color="#5ceee0" stop-opacity=".2"/>
+    </linearGradient>
+    <pattern id="blueprint" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M0 42V0H42" fill="none" stroke="#7cc7da" stroke-width="1.2" opacity=".1"/>
+      <circle r="1.1" fill="#96e6e4" opacity=".22"/>
+    </pattern>
+    <path id="cross" d="M-6 0H6M0-6V6"/>
+    <path id="star" d="M0-18C2-4 4-2 18 0C4 2 2 4 0 18C-2 4-4 2-18 0C-4-2-2-4 0-18Z"/>
+    <circle id="key" r="14.5" fill="url(#dial)" stroke="#fcffff" stroke-width="1.1"/>
+  </defs>
+  <g clip-path="url(#banner)">
+    <path fill="url(#base)" d="M0 0h1200v390H0z"/>
+    <ellipse cx="882" cy="220" rx="442" ry="344" fill="url(#halo)"/>
+    <path d="M0 0h1200v390H0z" fill="url(#blueprint)"/>
+    <g fill="none" stroke="#77d3d9">
+      <path d="M150 55H568M87 55H66M66 55V324H1140V55H1047" opacity=".22"/>
+      <path d="M515 0V390M852 0V390M515 195H1200" stroke-dasharray="3 7" opacity=".26"/>
+      <g opacity=".75" stroke-width="1.6">
+        <use xlink:href="#cross" x="66" y="55"/><use xlink:href="#cross" x="66" y="324"/>
+        <use xlink:href="#cross" x="515" y="55"/><use xlink:href="#cross" x="515" y="324"/>
+        <use xlink:href="#cross" x="1140" y="55"/><use xlink:href="#cross" x="1140" y="324"/>
+      </g>
+      <g transform="translate(852 195)">
+        <circle r="216" opacity=".24"/>
+        <circle r="179" stroke-dasharray="1.4 8" stroke-width="4" opacity=".51"/>
+        <circle r="137" opacity=".4"/>
+        <path d="M-188-107A216 216 0 0 1-96-194M177 124A216 216 0 0 1 111 185" stroke="#4ee4d4" stroke-width="3"/>
+        <path d="M-119 68A137 137 0 0 0-29 134M39-131A137 137 0 0 1 130-43" stroke="#7ceee3" stroke-width="2"/>
+      </g>
+    </g>
+    <g fill="#6aeee1">
+      <circle cx="95" cy="55" r="5.5"/><circle cx="116" cy="55" r="5.5" opacity=".57"/><circle cx="137" cy="55" r="5.5" opacity=".3"/>
+      <circle cx="733" cy="263" r="4"/>
+    </g>
+    <g fill="#ffca68">
+      <use xlink:href="#star" transform="translate(1004 85) scale(.85)"/>
+      <use xlink:href="#star" transform="translate(741 102) scale(.45)"/>
+      <circle cx="982" cy="152" r="3.8"/>
+    </g>
+    <g fill="#f3fcfe" fill-rule="evenodd" transform="translate(96 99)">
+      <path d="M0 139V6Q0 2 4 2H58C91 2 109 22 109 50S90 98 58 98H31V139ZM31 29V71H56C70 71 78 63 78 50S70 29 56 29Z"/>
+      <path d="M192 40H221V139H192V128C184 138 174 142 159 142C131 142 111 120 111 90C111 60 131 37 159 37C174 37 185 42 192 52ZM166 63C151 63 141 74 141 90C141 105 151 116 166 116C181 116 192 105 192 90C192 74 181 63 166 63Z"/>
+      <path d="M239 40H269V95Q269 116 287 116C300 116 309 106 309 91V40H339V139H310V127C302 137 291 142 276 142C253 142 239 127 239 100Z"/>
+      <path d="M359 0H389V139H359Z"/>
+      <rect x="406" y="110" width="29" height="29" rx="8" fill="#ffca68"/>
+    </g>
+    <g transform="translate(98 281)">
+      <path d="M6-6H18A6 6 0 1 0 12-12V12A6 6 0 1 0 18 6H-6A6 6 0 1 0 0 12V-12A6 6 0 1 0-6-6Z"
+            transform="translate(8 0) scale(.84)" fill="none" stroke="#60ecd8" stroke-width="3.3" stroke-linejoin="round"/>
+      <text x="46" y="10" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="30" font-weight="500" letter-spacing="1.4" fill="#c2e1ec">macOS 独立开发者</text>
+    </g>
+    <g fill="none" stroke="url(#wave)" stroke-linecap="round" stroke-width="7">
+      <path d="M499 192v6M515 189v12M531 183v24M547 191v8M563 182v26M579 171v48M595 181v28M611 169v52M627 146v98M643 127v136M659 156v78M675 178v34M691 161v68M707 177v36M723 186v18M739 183v24M755 191v8M771 187v16M787 190v10"/>
+      <path d="M917 191v8M933 186v18M949 182v26M965 189v12M981 183v24M997 169v52M1013 137v116M1029 152v86M1045 173v44M1061 163v64M1077 172v46M1093 182v26M1109 188v14M1125 191v8M1141 187v16M1157 192v6M1173 191v8"/>
+    </g>
+    <g transform="translate(852 195) rotate(20)">
+      <rect x="-53" y="-161" width="107" height="347" rx="22" fill="#071626" opacity=".26"/>
+      <rect x="-51" y="-167" width="102" height="344" rx="20" fill="#577585" stroke="#061e2a" stroke-width="2"/>
+      <rect x="-51" y="-172" width="102" height="344" rx="20" fill="url(#silver)" stroke="#edf9fb" stroke-width="1.2"/>
+      <g fill="none" stroke="#344c5b" stroke-width="1.8" stroke-linecap="round">
+        <circle cx="-26" cy="-144" r="12" fill="#f5fbfc" stroke="#91aeba"/>
+        <path d="M-26-151v7M-30-148a6 6 0 1 0 8 0"/>
+        <circle cx="26" cy="-144" r="12" fill="#ffcb68" stroke="#ce8d37"/>
+        <rect x="24" y="-151" width="4" height="8" rx="2" fill="#344c5b"/>
+        <path d="M21-146a5 5 0 0 0 10 0M26-141v3"/>
+      </g>
+      <circle cy="-82" r="43" fill="url(#dial)" stroke="#fcffff" stroke-width="2"/>
+      <circle cy="-82" r="22" fill="url(#dial)" stroke="#071822" stroke-width="2"/>
+      <circle cy="-82" r="20" fill="none" stroke="#a4e0e7" opacity=".28"/>
+      <use xlink:href="#key" x="-21" y="-16"/>
+      <use xlink:href="#key" x="-21" y="21"/>
+      <use xlink:href="#key" x="-21" y="58"/>
+      <use xlink:href="#key" x="21" y="58"/>
+      <rect x="6.5" y="-30.5" width="29" height="66" rx="14.5" fill="url(#dial)" stroke="#fcffff" stroke-width="1.1"/>
+      <g fill="none" stroke="#ebf8fa" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+        <path d="M-18-21l-6 5 6 5M-27 26v-7l6-5 6 5v7zM-27 54h12M-27 58h12M-27 62h12M15-16h12M21-22v12M15 21h12M18 64h6"/>
+        <rect x="14" y="52" width="14" height="10" rx="2.5"/>
+      </g>
+      <path d="M-15 121h30" stroke="#879fab" stroke-linecap="round" stroke-width="2" opacity=".62"/>
+    </g>
+  </g>
+</svg>
